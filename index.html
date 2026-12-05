@@ -5,14 +5,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mexico City Urban Transformation</title>
-<meta name="description" content="Interactive map of Mexico City's urban transformation: Airbnb density, colonia-level commercial change from INEGI DENUE 2019–2025, coworking and co-living spaces, and venues hosting international-oriented events.">
+<meta name="description" content="Interactive map of Mexico City's urban transformation: Airbnb density, colonia-level commercial change from INEGI DENUE 2019–2026, coworking and co-living spaces, and venues hosting international-oriented events.">
 <!-- This page is embedded at maxbrichta.com; the canonical sends ranking
      signals there rather than splitting them across two URLs. Update this
      line if the Wix slug changes. -->
 <link rel="canonical" href="https://www.maxbrichta.com/cdmx-urban-tranformation">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mexico City Urban Transformation">
-<meta property="og:description" content="Airbnb density, commercial change by colonia 2019–2025, and the venues hosting Mexico City's international event circuit.">
+<meta property="og:description" content="Airbnb density, commercial change by colonia 2019–2026, and the venues hosting Mexico City's international event circuit.">
 <meta property="og:url" content="https://www.maxbrichta.com/cdmx-urban-tranformation">
 <!-- Add once a 1200x630 preview image exists in the repo:
 <meta property="og:image" content="https://maxbrichta.github.io/CDMX-event-network/preview.png"> -->
@@ -472,7 +472,7 @@ textarea{resize:vertical;font-family:var(--font-data);font-size:12px;line-height
       <h2>Data provided by</h2>
       <ul class="srclist">
         <li><a href="https://insideairbnb.com/get-the-data/" target="_blank" rel="noopener">Inside Airbnb</a> — short-let listings</li>
-        <li><a href="https://www.inegi.org.mx/app/descarga/?ti=6" target="_blank" rel="noopener">INEGI DENUE</a> — business census, 2019 and 2025</li>
+        <li><a href="https://www.inegi.org.mx/app/descarga/?ti=6" target="_blank" rel="noopener">INEGI DENUE</a> — business census, 2019 and 2026</li>
         <li><a href="https://sig.cdmx.gob.mx/datos/descarga" target="_blank" rel="noopener">SIGCDMX catastro</a> — property and construction, 2021</li>
         <li><a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps</a> — online business listings, 2026</li>
         <li><a href="https://www.eventbrite.com/d/mexico--ciudad-de-mexico/eventos-cdmx/" target="_blank" rel="noopener">Eventbrite</a> — Ciudad de México</li>
@@ -608,9 +608,9 @@ var ES = {
   'Cafés per corner shop': 'Cafeterías por tienda de abarrotes',
   'Cafés per km²': 'Cafeterías por km²',
   'All businesses per km²': 'Todos los negocios por km²',
-  'Change in cafés, 2019→2025': 'Cambio en cafeterías, 2019→2025',
-  'Change in corner shops, 2019→2025': 'Cambio en tiendas de abarrotes, 2019→2025',
-  'Change in all businesses, 2019→2025': 'Cambio en el total de negocios, 2019→2025',
+  'Change in cafés, 2019→2026': 'Cambio en cafeterías, 2019→2026',
+  'Change in corner shops, 2019→2026': 'Cambio en tiendas de abarrotes, 2019→2026',
+  'Change in all businesses, 2019→2026': 'Cambio en el total de negocios, 2019→2026',
   'Built or remodelled since 2010': 'Construido o remodelado desde 2010',
   'Median year of build/remodel': 'Año mediano de construcción o remodelación',
   'Land value per m²': 'Valor del suelo por m²',
@@ -631,8 +631,8 @@ var ES = {
   /* --- dataset notes ------------------------------------------------ */
   'Inside Airbnb, CDMX, Sept 2026 · aggregated, no hosts or addresses':
     'Inside Airbnb, CDMX, septiembre 2026 · agregado, sin anfitriones ni domicilios',
-  'INEGI DENUE, CDMX · Nov 2019 vs May 2025 · a re-canvassed directory, not a closings register':
-    'INEGI DENUE, CDMX · noviembre 2019 vs mayo 2025 · un directorio levantado de nuevo cada ronda, no un registro de cierres',
+  'INEGI DENUE, CDMX · Nov 2019 vs Nov 2026 · a re-canvassed directory, not a closings register':
+    'INEGI DENUE, CDMX · noviembre 2019 vs noviembre 2026 · un directorio levantado de nuevo cada ronda, no un registro de cierres',
   'SIGCDMX catastro, 2021 · año de construcción also records the last remodel, and land values are cadastral, so both read as relative':
     'Catastro SIGCDMX, 2021 · el año de construcción también registra la última remodelación, y los valores del suelo son catastrales, así que ambos se leen en términos relativos',
   'Overture Maps places, Oct 2026 · 94% Meta (Facebook/Instagram), 2.6% Microsoft, 2.2% Foursquare · confidence ≥ 0.5 · platform entries are not businesses, and a low score means invisible to the apps, not empty of commerce · the measures read it trade by trade as well as overall, because a colonia can be invisible in general and highly visible in one trade':
@@ -652,8 +652,8 @@ var ES = {
   'Airbnb listings per km². The densest postal codes are Hipódromo, Condesa and Roma Norte — the same blocks the event circuit runs through.':
     'Anuncios de Airbnb por km². Los códigos postales más densos son Hipódromo, Condesa y Roma Norte — las mismas cuadras por donde pasa el circuito de eventos.',
   'What changed in commerce': 'Qué cambió en el comercio',
-  'Change in cafés between the Nov 2019 and May 2025 business registers. A re-canvassed directory, not a register of openings and closings.':
-    'Cambio en cafeterías entre los registros de negocios de noviembre 2019 y mayo 2025. Es un directorio levantado de nuevo cada ronda, no un registro de aperturas y cierres.',
+  'Change in cafés between the Nov 2019 and Nov 2026 business registers. A re-canvassed directory, not a register of openings and closings.':
+    'Cambio en cafeterías entre los registros de negocios de noviembre 2019 y noviembre 2026. Es un directorio levantado de nuevo cada ronda, no un registro de aperturas y cierres.',
   'Where buildings were renewed': 'Dónde se renovaron los edificios',
   'Share of built surface dated 2010 or later. The cadastre records construction OR the last remodel, which is what makes this a renovation signal.':
     'Proporción de la superficie construida fechada en 2010 o después. El catastro registra la construcción O la última remodelación, y por eso esto funciona como señal de renovación.',
@@ -669,11 +669,11 @@ var ES = {
   'All businesses': 'Todos los negocios',
   'Cafés': 'Cafeterías',
   'Corner shops': 'Tiendas de abarrotes',
-  'Bars (2025)': 'Bares (2025)',
-  'Restaurants (2025)': 'Restaurantes (2025)',
-  'Lodging (2025)': 'Hospedaje (2025)',
-  'Tortillerías (2025)': 'Tortillerías (2025)',
-  'Gyms (2025)': 'Gimnasios (2025)',
+  'Bars (2026)': 'Bares (2026)',
+  'Restaurants (2026)': 'Restaurantes (2026)',
+  'Lodging (2026)': 'Hospedaje (2026)',
+  'Tortillerías (2026)': 'Tortillerías (2026)',
+  'Gyms (2026)': 'Gimnasios (2026)',
   'Registered businesses': 'Negocios registrados',
   'All trades': 'Todos los giros',
   ' per business': ' por negocio',
@@ -717,7 +717,7 @@ var ES = {
 
   /* --- data provided by --------------------------------------------- */
   '— short-let listings': '— anuncios de renta corta',
-  '— business census, 2019 and 2025': '— censo de negocios, 2019 y 2025',
+  '— business census, 2019 and 2026': '— censo de negocios, 2019 y 2026',
   '— property and construction, 2021': '— propiedad y construcción, 2021',
   '— online business listings, 2026': '— registros de negocios en línea, 2026',
   '— Ciudad de México': '— Ciudad de México',
@@ -2149,7 +2149,7 @@ function drawTable(){
              a listing or a host; host names, ids and individual coordinates
              are dropped during aggregation, so the finest grain is a count
              for a postal code.
-   Commerce — INEGI DENUE, Nov 2019 against May 2025. A directory re-canvassed
+   Commerce — INEGI DENUE, Nov 2019 against Nov 2026. A directory re-canvassed
              each round, NOT a register of openings and closings, and it
              undercounts informal commerce. Net change is a direction and a
              rough magnitude, not a count of businesses that shut.
@@ -2246,7 +2246,7 @@ var CHORO = {
   },
   commerce: {
     label: 'Commerce (DENUE)',
-    note: 'INEGI DENUE, CDMX · Nov 2019 vs May 2025 · a re-canvassed directory, not a closings register',
+    note: 'INEGI DENUE, CDMX · Nov 2019 vs Nov 2026 · a re-canvassed directory, not a closings register',
     data: function(){ return denView(); },
     popup: denPopup,
     metrics: {
@@ -2259,11 +2259,11 @@ var CHORO = {
       unitdens:{title:'All businesses per km²', breaks:[150,400,800,1500],
         get:function(d,g){ return g.k ? d.n1/g.k : null; },
         fmt:function(v){ return num(Math.round(v)); }},
-      dcafe:{title:'Change in cafés, 2019→2025', breaks:[-4,-1,2,5], diverging:true,
+      dcafe:{title:'Change in cafés, 2019→2026', breaks:[-4,-1,2,5], diverging:true,
         get:function(d){ return d.c1-d.c0; }, fmt:function(v){ return signed(Math.round(v)); }},
-      dab:{title:'Change in corner shops, 2019→2025', breaks:[-8,-2,2,8], diverging:true,
+      dab:{title:'Change in corner shops, 2019→2026', breaks:[-8,-2,2,8], diverging:true,
         get:function(d){ return d.a1-d.a0; }, fmt:function(v){ return signed(Math.round(v)); }},
-      dunits:{title:'Change in all businesses, 2019→2025', breaks:[-15,-5,5,15],
+      dunits:{title:'Change in all businesses, 2019→2026', breaks:[-15,-5,5,15],
         diverging:true, minN0:100,
         get:function(d){ return d.n0 ? 100*(d.n1-d.n0)/d.n0 : null; },
         fmt:function(v){ return (v>0?'+':'')+Math.round(v)+'%'; }}
@@ -2343,7 +2343,7 @@ var choroMetric = {airbnb:'density', commerce:'ratio'};
    they can differ from the baked DEN figures by a handful per postal code
    where a point sits on a boundary.
 ----------------------------------------------------------------*/
-var DENV_PICK = ['1119','1120','1123','1124','0525'];
+var DENV_PICK = ['1119','1120','1123','1124','0525','1126'];
 var DENV_BASE = '1119';
 
 /* One series per dataset that has one. Commerce compares a selected release
@@ -2403,8 +2403,8 @@ function denvCurrentTag(){ return currentTag('commerce'); }
 
 /* A table shaped like DEN, with the "0" columns pinned to the baseline
    release and the "1" columns taken from whichever release the slider sits
-   on. The 2025-only extras (bars, restaurants, lodging) pass through
-   untouched — they have no series and the popup labels them as 2025. */
+   on. The 2026-only extras (bars, restaurants, lodging) pass through
+   untouched — they have no series and the popup labels them as 2026. */
 function denView(){
   if(!seriesCfg('commerce')) return DEN;
   var bi = denvIndex(DENV_BASE), ci = denvIndex(denvCurrentTag());
@@ -2527,11 +2527,11 @@ function denPopup(cp, g, d, m, thin){
   h += tr('Cafés', delta(d.c0, d.c1));
   h += tr('Corner shops', delta(d.a0, d.a1));
   h += tr('Cafés per corner shop', d.a1 ? (d.c1/d.a1).toFixed(2) : '—');
-  h += tr('Bars (2025)', num(d.b1));
-  h += tr('Restaurants (2025)', num(d.r1));
-  h += tr('Lodging (2025)', num(d.l1));
-  h += tr('Tortillerías (2025)', num(d.t1));
-  h += tr('Gyms (2025)', num(d.g1));
+  h += tr('Bars (2026)', num(d.b1));
+  h += tr('Restaurants (2026)', num(d.r1));
+  h += tr('Lodging (2026)', num(d.l1));
+  h += tr('Tortillerías (2026)', num(d.t1));
+  h += tr('Gyms (2026)', num(d.g1));
   h += '</table>';
   if(thin) h += '<div class="abnote">'+esc(t('Outlined, not shaded: '))+esc(thin)+
                 esc(t('. The counts above are exact.'))+'</div>';
@@ -3307,7 +3307,7 @@ var VIEWS = [
     note:'Airbnb listings per km². The densest postal codes are Hipódromo, Condesa and Roma Norte — the same blocks the event circuit runs through.',
     choro:'airbnb', metric:'density', only:null, color:'layer', at:RC },
   { name:'What changed in commerce',
-    note:'Change in cafés between the Nov 2019 and May 2025 business registers. A re-canvassed directory, not a register of openings and closings.',
+    note:'Change in cafés between the Nov 2019 and Nov 2026 business registers. A re-canvassed directory, not a register of openings and closings.',
     choro:'commerce', metric:'dcafe', only:null, color:'layer', at:RC, vintage:'last' },
   { name:'Where buildings were renewed',
     note:'Share of built surface dated 2010 or later. The cadastre records construction OR the last remodel, which is what makes this a renovation signal.',
