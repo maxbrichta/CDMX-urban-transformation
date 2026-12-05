@@ -3163,12 +3163,18 @@ var abMetricWrap= document.getElementById('ab-metric-wrap');
 
 /* Remembered per dataset, so switching Airbnb -> Commerce -> Airbnb does not
    lose the measure you had chosen on each. */
-/* A first visit opens with Airbnb shading on, at the newest extract, rather
-   than with (none): the opening frame was markers on a blank basemap, which
-   gave no sign that the shading is half of what the map is for. Someone who
-   has been here before keeps whatever they last chose — including (none), so
-   an explicit "off" is honoured rather than re-defaulted on every return. */
-var DEFAULT_CHORO = 'airbnb', DEFAULT_METRIC = 'density';
+/* A first visit opens on the social infrastructure: venue, co-working,
+   co-living and hostel markers over a plain basemap, with no colonia shading.
+   That is the frame the map is meant to be read from; shading is a lens the
+   reader chooses, and the Colonia shading section sits directly under Show me
+   so it is the first thing offered rather than something to go hunting for.
+   Someone who has been here before keeps whatever they last chose — including
+   (none), so an explicit "off" is honoured rather than re-defaulted on every
+   return. Only an explicit choice is ever written to storage, so a previous
+   visitor who never touched the control lands here too.
+   To open with shading on instead, set DEFAULT_CHORO to a CHORO key;
+   DEFAULT_METRIC is the measure it would start at. */
+var DEFAULT_CHORO = '', DEFAULT_METRIC = 'density';
 var choroStored = null;
 try{ choroStored = localStorage.getItem(STORE+'-cholayer'); }catch(e){}
 choroKey = (choroStored === null) ? DEFAULT_CHORO : (choroStored || '');
@@ -3411,9 +3417,10 @@ function foldable(){
     try{ shut = localStorage.getItem(STORE+'-fold-'+id)==='1'; }catch(e){}
     /* Default: the presets and the search box open, the rest shut. Someone
        who opens a section keeps it open on the next visit. */
-    /* Colonia shading joins the open set because shading is now on by
-       default, and its legend lives inside the section — shading with the
-       legend shut away is shading nobody can read. */
+    /* Colonia shading joins the open set even though nothing is shaded on
+       arrival. The opening frame is markers only, so an open section with its
+       Dataset control in plain view is what tells a reader the shading exists
+       at all; shut, it reads as though the map has no such thing. */
     if(localStorageMissing(id)) shut = (id!=='show-me' && id!=='search' && id!=='colonia-shading');
     sec.classList.toggle('shut', shut);
     h.addEventListener('click', function(){
@@ -3475,6 +3482,10 @@ retile();
 applyMode();
 renderNets();
 renderDays();
+/* Land on the social infrastructure. Marked, not applied: see DEFAULT_CHORO.
+   Skipped when the reader has chosen a shading layer before, including an
+   explicit (none), because their filters may no longer match the preset. */
+if(choroStored === null && !choroKey) activeView = 0;
 renderViews();
 foldable();
 render();
